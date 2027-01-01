@@ -19,3 +19,10 @@
 - Freelancer: [freelancer.com.bd/u/staritfirm](https://www.freelancer.com.bd/u/staritfirm)
 
 Open to international B2B contracts and remote engineering roles.
+
+- Email: [admin@staritfirm.com](mailto:admin@staritfirm.com)
+- Facebook: [facebook.com/staritfirm](https://facebook.com/staritfirm)
+- X: [x.com/staritfirm](https://x.com/staritfirm)
+
+
+
