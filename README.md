@@ -11,18 +11,14 @@
 - WordPress/WooCommerce ecosystems & technical SEO/GEO
 
 ### Stack
-`Go` `TypeScript` `React` `Next.js` `Node.js` `Python / FastAPI` `WordPress / PHP` `PostgreSQL` `Redis` `Docker` `WebSockets` `Linux VPS DevOps`
+`Go` `TypeScript` `React` `Next.js` `Node.js` `Python / FastAPI` `WordPress / PHP` `PostgreSQL` `Redis` `Docker` `Nginx` `Linux`
 
 ### Links
 - Website: [staritfirm.com](https://staritfirm.com)
-- LinkedIn: [linkedin.com/in/developer-jahidul-islam](https://www.linkedin.com/in/developer-jahidul-islam/)
-- Freelancer: [freelancer.com.bd/u/staritfirm](https://www.freelancer.com.bd/u/staritfirm)
-
-Open to international B2B contracts and remote engineering roles.
-
 - Email: [admin@staritfirm.com](mailto:admin@staritfirm.com)
+- LinkedIn: [linkedin.com/in/developer-jahidul-islam](https://www.linkedin.com/in/developer-jahidul-islam/)
 - Facebook: [facebook.com/staritfirm](https://facebook.com/staritfirm)
 - X: [x.com/staritfirm](https://x.com/staritfirm)
+- Freelancer: [freelancer.com/u/developerjahidul](https://www.freelancer.com/u/developerjahidul)
 
-
-
+Open to: consulting, architecture reviews, and long-term product engineering partnerships.
