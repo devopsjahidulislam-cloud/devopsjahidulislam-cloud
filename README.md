@@ -19,7 +19,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Ummah Help](https://github.com/staritfirm/ummah-help-showcase)** · [Live ↗](https://ummahhelp.com) | Live Islamic charitable fundraising platform for zakat & sadaqah to checked projects | TypeScript · PostgreSQL |
+| **[Ummah Help](https://github.com/staritfirm/ummah-help-showcase)** · [Live ↗](https://ummahhelp.com) | Live Islamic charitable fundraising platform for zakat & sadaqah to checked projects | TypeScript · Next.js · Stripe |
 | **[StarChart Platform](https://github.com/staritfirm/starchart-platform-showcase)** | Real-time market charting — custom canvas engine, WebSocket streaming, admin console | Go · TypeScript · WebSockets |
 | **[NL Legal Guidance](https://github.com/staritfirm/nl-legal-guidance-showcase)** | AI-assisted Dutch legal guidance with client, advocate & admin portals | FastAPI · TypeScript · RAG |
 | **[Qatar Logistics ERP](https://github.com/staritfirm/qatar-logistics-erp-showcase)** | Workforce, payroll, accounting, sales & delivery ERP | TypeScript · PostgreSQL |
